@@ -1,0 +1,40 @@
+{
+  "Estetica": [
+    {
+      "EstacaoAtendimento": "A-01",
+      "Horario": "2026-12-23T09:00:00+00:00",
+      "Nome": "Banho completo",
+      "Categoria": "Est\u00E9tica",
+      "AnoCriacao": 2024,
+      "CodigoServico": "1234567890123",
+      "Estado": "Dispon\u00EDvel"
+    },
+    {
+      "EstacaoAtendimento": "A-02",
+      "Horario": "2026-12-23T09:00:00+00:00",
+      "Nome": "Tosa higi\u00EAnica",
+      "Categoria": "Est\u00E9tica",
+      "AnoCriacao": 2023,
+      "CodigoServico": "1234567890124",
+      "Estado": "Dispon\u00EDvel"
+    }
+  ],
+  "Hospedagem": [
+    {
+      "DataPrevistaSaida": "2026-12-26T09:00:00+00:00",
+      "Nome": "Hotel di\u00E1rio",
+      "Categoria": "Hospedagem",
+      "AnoCriacao": 2025,
+      "CodigoServico": "1234567890125",
+      "Estado": "Dispon\u00EDvel"
+    },
+    {
+      "DataPrevistaSaida": "2026-12-19T09:00:00+00:00",
+      "Nome": "Hotel vencido",
+      "Categoria": "Hospedagem",
+      "AnoCriacao": 2024,
+      "CodigoServico": "1234567890126",
+      "Estado": "Dispon\u00EDvel"
+    }
+  ]
+}
